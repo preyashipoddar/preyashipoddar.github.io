@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preyashi Poddar Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal site, warm and confident, a product person who loves music
+   IDEA a record sleeve: projects read like a tracklist, the lead single first
+   PICTURE a phone showing the Audio Twin screen, set on a slowly turning record
+   COLOUR white ground, deep green band, lime accent, coral support
+   TYPE Unbounded display + Inter text
+   LAYOUT laptop: title left, phone and record right in the green band; phone: title, picture, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1210);--ink:light-dark(#141414,#eef2ee);--mute:light-dark(#4f5a54,#a9b4ad);--deep:light-dark(#0f3d2e,#0b2a20);--lime:#cdf564;--coral:light-dark(#c8432f,#ff7a66);--line:light-dark(#e2e7e3,#26302b);--card:light-dark(#f3f6f3,#151b18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:22px;font-weight:600;text-decoration:none;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#f3f7f2;padding:0 max(5vw,16px)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px}
+.nav b{font-family:Unbounded,Inter,sans-serif;font-weight:600;font-size:17px}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;display:inline-block;padding:10px 0}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--lime)}
+</style>
+<nav class="nav" aria-label="Main">
+<div class="wrap">
+<b>Preyashi Poddar</b>
+<ul><li><a href="#work">Work</a></li><li><a href="#more">Data and AI</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</div>
+</nav>
+
+<style>
+.hero{background:var(--deep);color:#f3f7f2;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"t p" "l p";gap:24px 48px;align-items:start}
+.ht{grid-area:t;padding-top:clamp(8px,4vw,56px)}
+.ht h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.ht h1 span{display:block}
+.ht p{font-size:17px;max-width:34em;color:#d6e2da;margin:20px 0 0}
+.hl{grid-area:l;display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(28px,4vw,64px)}
+.hl .main{background:var(--lime);color:#141414}
+.hl .alt{border:1.5px solid #8fb3a2;color:#f3f7f2}
+.hl a:hover{filter:brightness(1.08)}
+.hp{grid-area:p;position:relative;height:clamp(420px,44vw,540px);align-self:end}
+.shot{position:absolute;bottom:0;width:clamp(200px,20vw,250px);aspect-ratio:390/844;object-fit:cover;object-position:top;border-radius:30px 30px 0 0;border:7px solid #2a2a2a;border-bottom:0;background:#121212;display:block}
+.shot.b{left:44%;bottom:-6%;transform:rotate(6deg);opacity:.92}
+.shot.f{left:8%;box-shadow:12px 0 32px rgba(0,0,0,.35)}
+@media (max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "l"}.hp{height:420px}.shot{width:200px}.shot.f{left:calc(50% - 150px)}.shot.b{left:calc(50% - 30px)}.hl{padding-top:24px}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<div class="ht">
+<h1><span>Preyashi Poddar</span></h1>
+<p>Product analyst with a data science and psychology background. I like finding the real user problem, weighing the trade-offs, and prototyping until the idea is something you can tap through.</p>
+</div>
+<div class="hp">
+<img class="shot b" src="img/connected.webp" alt="Audio Twin screen: You're connected, with two merged circles" width="390" height="844">
+<img class="shot f" src="img/connect.webp" alt="Audio Twin screen: How you're connected, with a Connect with your twin button" width="390" height="844">
+</div>
+<div class="hl">
+<a class="btn main" href="#work">See my work</a>
+<a class="btn alt" href="https://www.linkedin.com/in/preyashipoddar">LinkedIn</a>
+<a class="btn alt" href="https://github.com/preyashipoddar">GitHub</a>
+</div>
+</div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(28px,4vw,40px)}
+.lead{color:var(--mute);font-size:17px;max-width:40em;margin:12px 0 32px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;border-top:4px solid var(--ink);padding-top:28px}
+.tag{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.tag li{font-size:13px;font-weight:600;padding:4px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.feat h3{font-size:clamp(24px,3vw,32px)}
+.feat .kind{color:var(--coral);font-weight:600;margin:0 0 8px}
+.feat>div>p{margin:16px 0 0}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:700}
+.facts dd{margin:0;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.acts .p{background:var(--ink);color:var(--bg)}
+.acts .s{border:1.5px solid var(--ink)}
+.acts a:hover{opacity:.85}
+@media (max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band sec" id="work">
+<div class="wrap">
+<h2>Product case studies</h2>
+<p class="lead">Each one starts with a problem I noticed as a user, then research, a prototype, and the metrics and risks I'd weigh before building it.</p>
+
+<article class="feat">
+<div>
+<p class="kind">Featured · December 2026</p>
+<h3>Spotify Audio Twin Connect</h3>
+<p>Wrapped 2026 matched every listener with an anonymous Audio Twin in another country, then gave them no way to reach each other. I designed a safe way for twins to connect through music.</p>
+<ul class="tag"><li>User research</li><li>Figma prototype</li><li>Metrics</li><li>Trust and safety</li></ul>
+<div class="acts">
+<a class="btn p" href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1">Open the prototype</a>
+</div>
+</div>
+<dl class="facts">
+<div><dt>Problem</dt><dd>People wanted to connect with their twin and were turning to unofficial sites, uploading their Wrapped cards and contact details.</dd></div>
+<div><dt>Research</dt><dd>Launch-week signals (a 1.2M-view post, a 268-vote community idea) plus 6 user interviews: 5 wanted to connect, and one suggested translated messages.</dd></div>
+<div><dt>Solution</dt><dd>Mutual opt-in: nothing is shared until both twins say yes, nobody is ever shown a rejection, and the first hello is a song.</dd></div>
+<div><dt>Metric</dt><dd>Share of matches where a twin saves a song from the other, or plays their Blend, within 30 days. Listening, not social activity.</dd></div>
+<div><dt>Top risk</dt><dd>Privacy. Kept 18+ only, opt-in, and easy to switch off.</dd></div>
+</dl>
+</article>
+</div>
+</section>
+
+<style>
+.gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}
+.gh h3{font-size:20px}
+.nb{display:flex;gap:8px}
+.nb button{width:44px;height:44px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 18px/1 Inter,sans-serif;cursor:pointer}
+.nb button:hover,.nb button:focus-visible{background:var(--ink);color:var(--bg)}
+.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 0 12px;outline:none}
+.gal li{flex:0 0 clamp(200px,22vw,228px);scroll-snap-align:start}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:22px;border:1px solid var(--line);background:#121212}
+.gal b{display:block;margin-top:12px;font-size:15px}
+.gal span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:2px}
+</style>
+<section class="band" style="padding-top:0" aria-label="Audio Twin flow">
+<div class="wrap">
+<div class="gh"><h3>The flow in five screens</h3><div class="nb"><button type="button" id="gprev" aria-label="Previous screen">&larr;</button><button type="button" id="gnext" aria-label="Next screen">&rarr;</button></div></div>
+<ol class="gal" id="gal" tabindex="0" aria-label="Prototype screens">
+<li><img src="img/connect.webp" alt="How you're connected screen with a Connect with your twin button" width="390" height="844" loading="lazy"><b>Tap Connect</b><span>Your twin isn't notified. You only connect if they tap too.</span></li>
+<li><img src="img/pending.webp" alt="Request sent screen with the twin greyed out and a pending clock" width="390" height="844" loading="lazy"><b>Request pending</b><span>A gentle wait. Many twins haven't opened Wrapped yet.</span></li>
+<li><img src="img/notify.webp" alt="Lock screen notification: Your Audio Twin said yes" width="390" height="844" loading="lazy"><b>Twin says yes</b><span>A notification tells you both chose to connect.</span></li>
+<li><img src="img/connected.webp" alt="You're connected screen with the two circles merged" width="390" height="844" loading="lazy"><b>You're connected</b><span>The circles merge and profiles are revealed.</span></li>
+<li><img src="img/sayhi.webp" alt="Chat screen with a suggested song and an editable hello note" width="390" height="844" loading="lazy"><b>Say hi with a song</b><span>A suggested song and note, translated automatically.</span></li>
+</ol>
+</div>
+</section>
+
+<style>
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column}
+.card h3{font-size:22px}
+.card .kind{color:var(--coral);font-weight:600;margin:0 0 8px}
+.card p{margin:12px 0 0}
+.card .acts{margin-top:auto;padding-top:20px}
+.soon{display:inline-block;font-size:13px;font-weight:700;padding:6px 14px;border-radius:14px;background:var(--lime);color:#141414}
+@media (max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0">
+<div class="wrap pair">
+<article class="card">
+<p class="kind">Course project · team of 3</p>
+<h3>TableTap: restaurant ordering app</h3>
+<p>I owned the market research: designed and ran questionnaires for both sides, surveying 30 potential diners and restaurant staff to choose the concept and size its growth potential against existing ordering apps.</p>
+<p>We built working Figma prototypes of the diner and restaurant screens and presented them to course staff and a product manager.</p>
+<ul class="tag"><li>Market research</li><li>Surveys</li><li>Figma prototype</li></ul>
+<div class="acts"><a class="btn s" href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z">Open the deck</a></div>
+</article>
+<article class="card">
+<p class="kind">Next case study</p>
+<h3>Song memories that come back</h3>
+<p>Many people play an album on repeat during a trip or a chapter of life. This idea lets Spotify notice those moments, tie them to the place, and bring them back a year later.</p>
+<p>I'm starting with user research on how people connect songs to memories, and how much location they'd be comfortable sharing.</p>
+<ul class="tag"><li>User research</li><li>Data product</li><li>Privacy</li></ul>
+<div class="acts"><span class="soon">In progress</span></div>
+</article>
+</div>
+</section>
+
+<style>
+.more{background:var(--card);border-block:1px solid var(--line)}
+.rows{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px 32px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.rows b{font-size:17px}
+.rows span{color:var(--mute)}
+.rows a{font-weight:600;white-space:nowrap}
+@media (max-width:760px){.rows li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band more" id="more">
+<div class="wrap">
+<h2 style="font-size:clamp(24px,3vw,32px)">Data and AI projects</h2>
+<p class="lead">The technical side: models and dashboards that turn data into a decision.</p>
+<ul class="rows">
+<li><b>Flu staffing dashboard</b><span>Turned a weekly flu forecast into a nurse staffing decision on a live Tableau dashboard with a cost slider, cutting simulated staffing cost 23 to 35% against CDC's baseline.</span><a href="https://public.tableau.com/app/profile/preyashi.poddar5739">Tableau</a></li>
+<li><b>PaperShield</b><span>A contract-risk tool built with RAG and GPT-4o, scored with a 5-metric LLM evaluation: 85% answer accuracy and 95% abstention accuracy.</span><a href="https://github.com/preyashipoddar/papershield">GitHub</a></li>
+</ul>
+</div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px}
+.about p{margin:0 0 14px}
+.exp{list-style:none;margin:0;padding:0}
+.exp li{padding:14px 0;border-bottom:1px solid var(--line)}
+.exp b{display:block}
+.exp span{color:var(--mute);font-size:15px}
+@media (max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+<div class="wrap about">
+<div>
+<h2 style="font-size:clamp(28px,4vw,40px);margin-bottom:20px">About</h2>
+<p>I studied data science and psychology at USC, which is a good mix for product work: one half asks what the numbers say, the other asks why people behave the way they do.</p>
+<p>I've built dashboards product managers used at Amazon, designed LLM evaluations for AI research, and run focus groups and surveys. Now I'm focused on product: finding problems worth solving and shaping what gets built.</p>
+</div>
+<ul class="exp">
+<li><b>Research Assistant, HUMANS Lab, USC</b><span>Designed the LLM evaluation for a study accepted at EMNLP 2026</span></li>
+<li><b>Business Intelligence Engineer Intern, Amazon</b><span>Defined KPIs with product managers and built a dashboard for 15+ stakeholders</span></li>
+<li><b>Project Management Intern, Open University Skolkovo</b><span>Ran the market research that reshaped a program's India launch</span></li>
+<li><b>B.A. Data Science and Psychology, USC</b><span>GPA 3.86, Dean's List, Renaissance Scholar</span></li>
+</ul>
+</div>
+</section>
+
+<style>
+.foot{background:var(--deep);color:#f3f7f2}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.foot h2{font-size:clamp(26px,4vw,40px);max-width:16em}
+.foot p{margin:12px 0 0;color:#d6e2da}
+.foot .links{display:flex;flex-wrap:wrap;gap:12px}
+.foot .links a{border:1.5px solid #8fb3a2;color:#f3f7f2}
+.foot .links a.m{background:var(--lime);color:#141414;border-color:var(--lime)}
+</style>
+<footer class="band foot" id="contact">
+<div class="wrap">
+<div>
+<h2>Let's talk about product.</h2>
+<p>preyashipoddar@gmail.com</p>
+</div>
+<div class="links">
+<a class="btn m" href="mailto:preyashipoddar@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/preyashipoddar">LinkedIn</a>
+<a class="btn" href="https://github.com/preyashipoddar">GitHub</a>
+</div>
+</div>
+</footer>
+<script>
+{
+const g=document.getElementById('gal');
+const step=d=>{const li=g.querySelector('li');const w=li?li.getBoundingClientRect().width+20:240;g.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('gprev').addEventListener('click',()=>step(-1));
+document.getElementById('gnext').addEventListener('click',()=>step(1));
+g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+}
+</script>
+</body>
+</html>
