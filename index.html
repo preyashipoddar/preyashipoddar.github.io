@@ -67,8 +67,8 @@ a{color:inherit}
 <p>Product analyst with a data science and psychology background. I like finding the real user problem, weighing the trade-offs, and prototyping until the idea is something you can tap through.</p>
 </div>
 <div class="hp">
-<img class="shot b" src="img/connected.webp" alt="Audio Twin screen: You're connected, with two merged circles" width="390" height="844">
-<img class="shot f" src="img/connect.webp" alt="Audio Twin screen: How you're connected, with a Connect with your twin button" width="390" height="844">
+<img class="shot b" src="img/connected.png" onerror="this.onerror=null;this.src='img/connected.webp'" alt="Audio Twin screen: You're connected, with two merged circles" width="390" height="844">
+<img class="shot f" src="img/connect.png" onerror="this.onerror=null;this.src='img/connect.webp'" alt="Audio Twin screen: How you're connected, with a Connect with your twin button" width="390" height="844">
 </div>
 <div class="hl">
 <a class="btn main" href="#work">See my work</a>
@@ -128,20 +128,21 @@ a{color:inherit}
 .gh h3{font-size:20px}
 .gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 0 12px;outline:none}
 .gal li{flex:0 0 clamp(190px,40vw,228px);scroll-snap-align:start}
-@media (min-width:1000px){.gal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}}
+@media (min-width:1000px){.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));overflow:visible}}
 .gal img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:22px;border:1px solid var(--line);background:#121212}
 .gal b{display:block;margin-top:12px;font-size:15px}
 .gal span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:2px}
 </style>
 <section class="band" style="padding-top:0" aria-label="Audio Twin flow">
 <div class="wrap">
-<div class="gh"><h3>The flow in five screens</h3></div>
+<div class="gh"><h3>The flow, screen by screen</h3></div>
 <ol class="gal" id="gal" tabindex="0" aria-label="Prototype screens">
-<li><img src="img/connect.webp" alt="How you're connected screen with a Connect with your twin button" width="390" height="844" loading="lazy"><b>Tap Connect</b><span>Your twin isn't notified. You only connect if they tap too.</span></li>
-<li><img src="img/pending.webp" alt="Request sent screen with the twin greyed out and a pending clock" width="390" height="844" loading="lazy"><b>Request pending</b><span>A gentle wait. Many twins haven't opened Wrapped yet.</span></li>
-<li><img src="img/notify.webp" alt="Lock screen notification: Your Audio Twin said yes" width="390" height="844" loading="lazy"><b>Twin says yes</b><span>A notification tells you both chose to connect.</span></li>
-<li><img src="img/connected.webp" alt="You're connected screen with the two circles merged" width="390" height="844" loading="lazy"><b>You're connected</b><span>The circles merge and profiles are revealed.</span></li>
-<li><img src="img/sayhi.webp" alt="Chat screen with a suggested song and an editable hello note" width="390" height="844" loading="lazy"><b>Say hi with a song</b><span>A suggested song and note, translated automatically.</span></li>
+<li><img src="img/connect.png" onerror="this.onerror=null;this.src='img/connect.webp'" alt="How you're connected screen with a Connect with your twin button" width="390" height="844" loading="lazy"><b>Tap Connect</b><span>Your twin isn't notified. You only connect if they tap too.</span></li>
+<li><img src="img/pending.png" onerror="this.onerror=null;this.src='img/pending.webp'" alt="Request sent screen with the twin greyed out and a pending clock" width="390" height="844" loading="lazy"><b>Request pending</b><span>A gentle wait. Many twins haven't opened Wrapped yet.</span></li>
+<li><img src="img/notify.png" onerror="this.onerror=null;this.src='img/notify.webp'" alt="Lock screen notification: Your Audio Twin said yes" width="390" height="844" loading="lazy"><b>Twin says yes</b><span>A notification tells you both chose to connect.</span></li>
+<li><img src="img/connected.png" onerror="this.onerror=null;this.src='img/connected.webp'" alt="You're connected screen with the two circles merged" width="390" height="844" loading="lazy"><b>You're connected</b><span>The circles merge and profiles are revealed.</span></li>
+<li><img src="img/sayhi.png" onerror="this.onerror=null;this.src='img/sayhi.webp'" alt="Chat screen with a suggested song and an editable hello note" width="390" height="844" loading="lazy"><b>Say hi with a song</b><span>A suggested song and note, translated automatically.</span></li>
+<li><img src="img/reply.png" onerror="this.closest('li').remove()" alt="Chat screen: Lucas replies, translated from Portuguese, and sends a song back" width="390" height="844" loading="lazy"><b>The reply, translated</b><span>Lucas answers in Portuguese and you read it in English, with the original underneath.</span></li>
 </ol>
 </div>
 </section>
