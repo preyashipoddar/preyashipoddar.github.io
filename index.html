@@ -128,7 +128,7 @@ a{color:inherit}
 .gh h3{font-size:20px}
 .gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 0 12px;outline:none}
 .gal li{flex:0 0 clamp(190px,40vw,228px);scroll-snap-align:start}
-@media (min-width:1000px){.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));overflow:visible}}
+@media (min-width:1000px){.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);overflow:visible}}
 .gal img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:22px;border:1px solid var(--line);background:#121212}
 .gal b{display:block;margin-top:12px;font-size:15px}
 .gal span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:2px}
