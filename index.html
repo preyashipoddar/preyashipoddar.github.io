@@ -39,7 +39,7 @@ a{color:var(--blue)}
 <nav class="nav" aria-label="Main">
 <div class="wrap">
 <b>preyashi</b>
-<ul><li><a href="#projects">Tracklist</a></li><li><a href="#audio-twin">Case study</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#audio-twin">Case study</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
 </div>
 </nav>
 
@@ -98,43 +98,37 @@ a{color:var(--blue)}
 
 <style>
 .proj{background:var(--paper);border-block:1px solid var(--line)}
-.ph2{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:8px}
+.ph2{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:24px}
 .ph2 h2{font-size:clamp(28px,4vw,40px)}
 .ph2 .hand{font-size:24px;color:var(--blue)}
-.sub{margin:0 0 28px;color:var(--mute);max-width:38em}
-.tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
-.tl::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;width:3px;background:#5a4a3f;border-radius:2px}
-.tr{display:grid;grid-template-columns:50px minmax(0,1fr);gap:18px;padding:0 0 30px}
-.tr:last-child{padding-bottom:0}
-.no{position:relative;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;font-family:Caveat,cursive;font-weight:700;font-size:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px var(--paper)}
-.tb{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
-.kind{margin:0;font-size:14px;font-weight:600;color:var(--mute)}
-.tb h3{font-size:21px;font-stretch:105%;margin-top:2px}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tb{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column}
+.tb.big{grid-column:1/-1;border-top:5px solid var(--red)}
+.kind{margin:0;font-size:14px;font-weight:600;color:var(--red)}
+.tb h3{font-size:21px;font-stretch:105%;margin-top:4px}
+.tb.big h3{font-size:clamp(22px,2.6vw,28px)}
 .why{margin:4px 0 8px;font-family:Caveat,cursive;font-weight:700;font-size:22px;line-height:1.2;color:var(--blue)}
-.d{margin:0;color:var(--ink)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.d{margin:0;max-width:44em}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
 .tags li{font-size:13px;font-weight:500;padding:2px 10px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
-.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:12px}
 .links a{font-weight:600;text-decoration:none}
 .links a:hover{text-decoration:underline}
 .wip{font-size:14px;font-weight:600;color:var(--mute)}
-@media (max-width:560px){.tr{grid-template-columns:40px minmax(0,1fr);gap:12px}.no{width:40px;height:40px;font-size:24px}.tl::before{left:19px}.tb{padding:16px}}
+@media (max-width:720px){.tl{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band proj" id="projects">
 <div class="wrap">
-<div class="ph2"><h2>Tracklist</h2><span class="hand">best played in order</span></div>
-<p class="sub">How I got from listening to users, to data, to studying how AI treats people, to designing products.</p>
-<ol class="tl">
-<li class="tr"><span class="no" aria-hidden="true">1</span><div class="tb"><p class="kind">Internship · 2023</p><h3>Focus group at Open University Skolkovo</h3><p class="why">where I learned to listen before building</p><p class="d">A tech education program was launching in India, so I ran a focus group with 15 engineering students. The demand was in AI, robotics and green tech, not what the program had planned, and they rebuilt the content around it.</p><ul class="tags"><li>Focus group</li><li>Market research</li></ul></div></li>
-<li class="tr"><span class="no" aria-hidden="true">2</span><div class="tb"><p class="kind">Internship · 2025</p><h3>Business intelligence at Amazon</h3><p class="why">data that product managers actually use</p><p class="d">Built two ETL pipelines, defined the KPIs in them with product managers, and built a QuickSight dashboard for 15+ stakeholders. I also cut a reporting pipeline's runtime in half.</p><ul class="tags"><li>SQL</li><li>ETL</li><li>QuickSight</li></ul></div></li>
-<li class="tr"><span class="no" aria-hidden="true">3</span><div class="tb"><p class="kind">Project</p><h3>Flu staffing dashboard</h3><p class="why">a forecast should tell someone what to do</p><p class="d">Forecasts weekly flu hospitalizations across the US, then shows how many nurses to schedule. The forecast scored 37% better than CDC's baseline.</p><ul class="tags"><li>Forecasting</li><li>Python</li><li>Tableau</li></ul><div class="links"><a href="https://public.tableau.com/app/profile/preyashi.poddar5739" target="_blank" rel="noopener">Live dashboard</a></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">4</span><div class="tb"><p class="kind">Research · EMNLP 2026</p><h3>PALMS: cultural alignment in LLMs</h3><p class="why">if AI talks to everyone, does it understand everyone?</p><p class="d">At the HUMANS Lab I fine-tuned models for five countries with LoRA and designed the evaluation comparing how culturally aligned they are. I co-authored the paper.</p><ul class="tags"><li>LoRA</li><li>Evaluation design</li></ul><div class="links"><a href="https://arxiv.org/pdf/2608.01458" target="_blank" rel="noopener">Read the paper</a></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">5</span><div class="tb"><p class="kind">Research · now</p><h3>Sycophancy and norms in LLMs</h3><p class="why">when AI just tells you what you want to hear</p><p class="d">I'm leading a project on when models agree with you no matter what, and when they fall back on stereotypes and social norms.</p><ul class="tags"><li>LLM behaviour</li><li>Social science</li></ul><div class="links"><span class="wip">In progress</span></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">6</span><div class="tb"><p class="kind">Project</p><h3>PaperShield</h3><p class="why">building an AI tool, and checking when it's wrong</p><p class="d">Upload a contract and it flags the risky clauses. Built with RAG, GPT-4o and LangChain, then tested on five contract types: 85% answer accuracy and 95% abstention accuracy.</p><ul class="tags"><li>RAG</li><li>LLM evaluation</li><li>Python</li></ul><div class="links"><a href="https://github.com/preyashipoddar/papershield" target="_blank" rel="noopener">GitHub</a></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">7</span><div class="tb"><p class="kind">Class project</p><h3>TableTap</h3><p class="why">my first app, designed with a team</p><p class="d">A restaurant ordering app. I ran the surveys with 30 diners and restaurant staff to pick the idea, and we built the diner and restaurant screens in Figma.</p><ul class="tags"><li>Surveys</li><li>Figma</li><li>Team of 3</li></ul><div class="links"><a href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z" target="_blank" rel="noopener">Deck and prototype</a></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">8</span><div class="tb"><p class="kind">Product case study</p><h3>Spotify Audio Twin Connect</h3><p class="why">designing for real people, trade-offs and all</p><p class="d">Wrapped 2026 tells you someone across the world has your exact music taste, then gives you no way to reach them. I designed an opt-in way for twins to connect, starting with a song.</p><ul class="tags"><li>User research</li><li>Figma</li><li>Metrics</li></ul><div class="links"><a href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener">Prototype</a><a href="#audio-twin">Case study</a></div></div></li>
-<li class="tr"><span class="no" aria-hidden="true">9</span><div class="tb"><p class="kind">Coming next</p><h3>Song memories</h3><p class="why">the albums I play on repeat on trips</p><p class="d">An idea for linking the albums you played on repeat to the places you were, and bringing them back a year later. I'm starting with user research.</p><ul class="tags"><li>User research</li><li>Privacy</li></ul><div class="links"><span class="wip">In progress</span></div></div></li>
-</ol>
+<div class="ph2"><h2>Tracklist</h2><span class="hand">what I've been working on</span></div>
+<ul class="tl">
+<li class="tb big"><p class="kind">Research · EMNLP 2026</p><h3>PALMS: cultural alignment in LLMs</h3><p class="why">if AI talks to everyone, does it understand everyone?</p><p class="d">At the HUMANS Lab at USC, I fine-tuned models for five countries with LoRA and designed the evaluation comparing how culturally aligned they are. I co-authored the paper.</p><ul class="tags"><li>LoRA</li><li>Evaluation design</li><li>Fine-tuning</li></ul><div class="links"><a href="https://arxiv.org/pdf/2608.01458" target="_blank" rel="noopener">Read the paper</a></div></li>
+<li class="tb"><p class="kind">Research · leading</p><h3>Sycophancy and norms in LLMs</h3><p class="why">when AI just tells you what you want to hear</p><p class="d">I'm leading a project on when models agree with you no matter what, and when they fall back on stereotypes and social norms.</p><ul class="tags"><li>LLM behaviour</li><li>Social science</li></ul><div class="links"><span class="wip">In progress</span></div></li>
+<li class="tb"><p class="kind">Product case study</p><h3>Spotify Audio Twin Connect</h3><p class="why">designing for real people, trade-offs and all</p><p class="d">Wrapped 2026 tells you someone across the world has your exact music taste, then gives you no way to reach them. I designed an opt-in way for twins to connect, starting with a song.</p><ul class="tags"><li>User research</li><li>Figma</li><li>Metrics</li></ul><div class="links"><a href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener">Prototype</a><a href="#audio-twin">Case study</a></div></li>
+<li class="tb"><p class="kind">AI tool</p><h3>PaperShield</h3><p class="why">building an AI tool, and checking when it's wrong</p><p class="d">Upload a contract and it flags the risky clauses. Built with RAG, GPT-4o and LangChain, then tested on five contract types: 85% answer accuracy and 95% abstention accuracy.</p><ul class="tags"><li>RAG</li><li>LLM evaluation</li><li>Python</li></ul><div class="links"><a href="https://github.com/preyashipoddar/papershield" target="_blank" rel="noopener">GitHub</a></div></li>
+<li class="tb"><p class="kind">Data dashboard</p><h3>Flu staffing dashboard</h3><p class="why">a forecast should tell someone what to do</p><p class="d">Forecasts weekly flu hospitalizations across the US, then shows how many nurses to schedule. The forecast scored 37% better than CDC's baseline.</p><ul class="tags"><li>Forecasting</li><li>Python</li><li>Tableau</li></ul><div class="links"><a href="https://public.tableau.com/app/profile/preyashi.poddar5739" target="_blank" rel="noopener">Live dashboard</a></div></li>
+<li class="tb"><p class="kind">Product · team of 3</p><h3>TableTap</h3><p class="why">asking diners and restaurants what they actually need</p><p class="d">A restaurant ordering app. I ran the surveys with 30 diners and restaurant staff to pick the idea, and we built the diner and restaurant screens in Figma.</p><ul class="tags"><li>Surveys</li><li>Figma</li></ul><div class="links"><a href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z" target="_blank" rel="noopener">Deck and prototype</a></div></li>
+<li class="tb"><p class="kind">In progress</p><h3>Song memories</h3><p class="why">the albums I play on repeat on trips</p><p class="d">An idea for linking the albums you played on repeat to the places you were, and bringing them back a year later. I'm starting with user research.</p><ul class="tags"><li>User research</li><li>Privacy</li></ul></li>
+</ul>
 </div>
 </section>
 
@@ -201,10 +195,10 @@ a{color:var(--blue)}
 <div>
 <h2>Experience</h2>
 <ul class="jobs">
-<li><b>Research Assistant, HUMANS Lab, USC</b><span class="when">Jan 2026 – now</span></li>
+<li><b>Research Assistant, HUMANS Lab, USC</b><span class="when">Jan 2026 – now</span><p>Fine-tuning and evaluating LLMs for cultural alignment. Co-authored <a href="https://arxiv.org/pdf/2608.01458" target="_blank" rel="noopener">PALMS</a>, published at EMNLP 2026. Leading a project on sycophancy and norm-following in LLMs.</p></li>
+<li><b>Business Intelligence Engineer Intern, Amazon</b><span class="when">May – Aug 2025</span><p>Built two ETL pipelines, defined the KPIs in them with product managers, and built a QuickSight dashboard used by 15+ stakeholders. Cut a reporting pipeline's runtime in half.</p></li>
 <li><b>Teaching Assistant, Intro to Python, USC</b><span class="when">Aug 2024 – May 2026</span><p>Taught 100 students. Two of my live-coded examples are now part of the course slides.</p></li>
-<li><b>Business Intelligence Engineer Intern, Amazon</b><span class="when">May – Aug 2025</span></li>
-<li><b>Project Management Intern, Open University Skolkovo</b><span class="when">Jun – Aug 2023</span></li>
+<li><b>Project Management Intern, Open University Skolkovo</b><span class="when">Jun – Aug 2023</span><p>Ran a focus group with Indian engineering students that changed what a tech education program launched in India.</p></li>
 </ul>
 </div>
 <div>
