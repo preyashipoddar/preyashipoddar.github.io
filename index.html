@@ -3,247 +3,297 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Preyashi Poddar Portfolio</title>
+<title>Preyashi Poddar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Caveat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE personal site, warm and confident, a product person who loves music
-   IDEA a record sleeve: projects read like a tracklist, the lead single first
-   PICTURE a phone showing the Audio Twin screen, set on a slowly turning record
-   COLOUR white ground, deep green band, lime accent, coral support
-   TYPE Unbounded display + Inter text
-   LAYOUT laptop: title left, phone and record right in the green band; phone: title, picture, links */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1210);--ink:light-dark(#141414,#eef2ee);--mute:light-dark(#4f5a54,#a9b4ad);--deep:light-dark(#0f3d2e,#0b2a20);--lime:#cdf564;--coral:light-dark(#c8432f,#ff7a66);--line:light-dark(#e2e7e3,#26302b);--card:light-dark(#f3f6f3,#151b18)}
+/* VOICE personal, warm, a little playful, easy to use
+   IDEA a mixtape: a cassette with her name on the label, Side A product, Side B data and AI
+   PICTURE a drawn cassette with turning reels and a ballpoint label, plus a staff-pick note
+   COLOUR white paper, near-black ink, tape red, ballpoint blue for handwriting and links
+   TYPE Archivo wide for headings, Inter for text, Caveat only for handwritten bits
+   LAYOUT laptop: intro left, cassette and note right; phone: name, cassette, intro */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--ink:light-dark(#1d1b1a,#f1ede6);--mute:light-dark(#5a554f,#b3aca2);--red:light-dark(#e2462b,#ff6a4d);--blue:light-dark(#2448d8,#8ea6ff);--paper:light-dark(#f7f4ee,#1e1c1a);--line:light-dark(#e3ded5,#33302c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-a{color:inherit}
-.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:22px;font-weight:600;text-decoration:none;white-space:nowrap}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:115%;font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:var(--blue)}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hand{font-family:Caveat,cursive;font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#f3f7f2;padding:0 max(5vw,16px)}
-.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:64px}
-.nav b{font-family:Unbounded,Inter,sans-serif;font-weight:600;font-size:17px}
-.nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-weight:500;display:inline-block;padding:10px 0}
-.nav ul a:hover,.nav ul a:focus-visible{color:var(--lime)}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;min-height:64px}
+.nav b{font-family:Caveat,cursive;font-size:28px;font-weight:700;color:var(--red)}
+.nav ul{display:flex;flex-wrap:wrap;gap:0 20px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--ink);text-decoration:none;font-weight:500;display:inline-block;padding:10px 0}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--red)}
 </style>
 <nav class="nav" aria-label="Main">
 <div class="wrap">
-<b>Preyashi Poddar</b>
-<ul><li><a href="#work">Work</a></li><li><a href="#more">Data and AI</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+<b>preyashi</b>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#audio-twin">Case study</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
 </div>
 </nav>
 
 <style>
-.hero{background:var(--deep);color:#f3f7f2;padding-top:clamp(24px,4vw,56px);padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"t p" "l p";gap:24px 48px;align-items:start}
-.ht{grid-area:t;padding-top:clamp(8px,4vw,56px)}
-.ht h1{font-size:clamp(34px,5vw,52px);font-weight:800}
-.ht h1 span{display:block}
-.ht p{font-size:17px;max-width:34em;color:#d6e2da;margin:20px 0 0}
-.hl{grid-area:l;display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(28px,4vw,64px)}
-.hl .main{background:var(--lime);color:#141414}
-.hl .alt{border:1.5px solid #8fb3a2;color:#f3f7f2}
-.hl a:hover{filter:brightness(1.08)}
-.hp{grid-area:p;display:flex;justify-content:center;align-items:flex-start;align-self:center;padding:8px 0 clamp(28px,4vw,56px)}
-.shot{position:relative;display:block;width:clamp(180px,19vw,230px);height:auto;aspect-ratio:390/844;border-radius:28px;border:6px solid #2a2a2a;background:#121212}
-.shot.f{order:1;z-index:1;box-shadow:12px 0 32px rgba(0,0,0,.35)}
-.shot.b{order:2;margin-left:-44px;margin-top:44px;transform:rotate(5deg)}
-@media (max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "l"}.shot{width:min(42vw,190px)}.hl{padding-top:0}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"t p" "i p";gap:20px 56px;align-items:start}
+.ht{grid-area:t}
+.ht h1{font-size:clamp(38px,5.4vw,58px)}
+.intro{grid-area:i}
+.intro p{margin:0 0 14px;font-size:17px;max-width:36em}
+.hp{grid-area:p;display:flex;flex-direction:column;align-items:center;gap:18px}
+.tape{width:100%;max-width:460px;height:auto;display:block}
+.reel{transform-box:fill-box;transform-origin:center;animation:turn 6s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.pick{align-self:flex-end;margin-right:4%;transform:rotate(-2deg);background:#fff27a;color:#1d1b1a;padding:14px 18px 16px;width:min(270px,100%);box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.pick .hand{font-size:22px;color:#b4361f;display:block;line-height:1}
+.pick b{display:block;font-size:16px;margin-top:6px}
+.pick span{display:block;font-size:14px;color:#4a4640}
+@media (max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "i"}.pick{align-self:center;margin-right:0}}
 </style>
 <header class="band hero">
 <div class="wrap">
 <div class="ht">
-<h1><span>Preyashi Poddar</span></h1>
-<p>Product analyst with a data science and psychology background. I like finding the real user problem, weighing the trade-offs, and prototyping until the idea is something you can tap through.</p>
+<h1>Hi, I'm Preyashi.</h1>
+</div>
+<div class="intro">
+<p>I graduated from USC in 2026 with a bachelor's in data science and psychology. Right now I'm a research assistant at the HUMANS Lab at USC, working on computational social science. I co-authored a paper published at EMNLP this year, and I'm leading a project on sycophancy and stereotypical, norm-following behaviour in LLMs.</p>
+<p>Before that, I was a business intelligence engineer intern at Amazon in Supply Chain Optimization Technologies.</p>
+<p>Lately I've been exploring product management a lot. I want to work where tech, design, business and users meet, which is why I've been building the Spotify and AI projects below.</p>
 </div>
 <div class="hp">
-<img class="shot b" src="img/connected.png" onerror="this.onerror=null;this.src='img/connected.webp'" alt="Audio Twin screen: You're connected, with two merged circles" width="390" height="844">
-<img class="shot f" src="img/connect.png" onerror="this.onerror=null;this.src='img/connect.webp'" alt="Audio Twin screen: How you're connected, with a Connect with your twin button" width="390" height="844">
-</div>
-<div class="hl">
-<a class="btn main" href="#work">See my work</a>
-<a class="btn alt" href="https://www.linkedin.com/in/preyashipoddar" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn alt" href="https://github.com/preyashipoddar" target="_blank" rel="noopener">GitHub</a>
+<svg class="tape" viewBox="0 0 460 290" role="img" aria-label="A cassette tape labelled Preyashi Poddar, mixtape 2026">
+<rect x="4" y="4" width="452" height="282" rx="18" fill="var(--red)"/>
+<rect x="4" y="4" width="452" height="282" rx="18" fill="none" stroke="#00000022" stroke-width="2"/>
+<rect x="30" y="26" width="400" height="168" rx="8" fill="#fbf8f2"/>
+<line x1="44" y1="64" x2="416" y2="64" stroke="#c9d4f2" stroke-width="1.5"/>
+<line x1="44" y1="92" x2="416" y2="92" stroke="#c9d4f2" stroke-width="1.5"/>
+<text x="46" y="57" font-family="Caveat, cursive" font-weight="700" font-size="32" fill="#2448d8">Preyashi Poddar · mixtape '26</text>
+<text x="46" y="86" font-family="Caveat, cursive" font-weight="600" font-size="20" fill="#2448d8">A: product   B: data + AI</text>
+<rect x="120" y="104" width="220" height="72" rx="36" fill="#2b2724"/>
+<rect x="196" y="122" width="68" height="36" rx="4" fill="#3d3833"/>
+<g class="reel"><circle cx="156" cy="140" r="24" fill="#f3efe8"/><circle cx="156" cy="140" r="9" fill="#2b2724"/><path d="M156 118v8M156 154v8M134 140h8M170 140h8" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/></g>
+<g class="reel"><circle cx="304" cy="140" r="24" fill="#f3efe8"/><circle cx="304" cy="140" r="9" fill="#2b2724"/><path d="M304 118v8M304 154v8M282 140h8M318 140h8" stroke="#2b2724" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M96 286l22-62h224l22 62z" fill="#00000026"/>
+<circle cx="150" cy="254" r="7" fill="#00000040"/><circle cx="310" cy="254" r="7" fill="#00000040"/>
+<circle cx="24" cy="24" r="5" fill="#00000030"/><circle cx="436" cy="24" r="5" fill="#00000030"/><circle cx="24" cy="266" r="5" fill="#00000030"/><circle cx="436" cy="266" r="5" fill="#00000030"/>
+</svg>
+<!-- To change Now playing, edit the song and artist below -->
+<aside class="pick" aria-label="Now playing">
+<span class="hand">now playing</span>
+<b>Revolving door (Lavern Mix)</b>
+<span>Tate McRae, Lavern</span>
+</aside>
 </div>
 </div>
 </header>
 
 <style>
-.sec h2{font-size:clamp(28px,4vw,40px)}
-.lead{color:var(--mute);font-size:17px;max-width:40em;margin:12px 0 32px}
-.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;border-top:4px solid var(--ink);padding-top:28px}
-.tag{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-.tag li{font-size:13px;font-weight:600;padding:4px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
-.feat h3{font-size:clamp(24px,3vw,32px)}
-.feat .kind{color:var(--coral);font-weight:600;margin:0 0 8px}
-.feat>div>p{margin:16px 0 0}
-.facts{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0}
-.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.facts dt{font-weight:700}
-.facts dd{margin:0;color:var(--mute)}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.acts .p{background:var(--ink);color:var(--bg)}
-.acts .s{border:1.5px solid var(--ink)}
-.acts a:hover{opacity:.85}
-@media (max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.proj{background:var(--paper);border-block:1px solid var(--line)}
+.ph2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.ph2 h2{font-size:clamp(28px,4vw,40px)}
+.filt{display:flex;flex-wrap:wrap;gap:8px}
+.filt button{min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.filt button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card[hidden]{display:none}
+.side{font-family:Caveat,cursive;font-weight:700;font-size:20px;line-height:1;color:var(--red)}
+.card h3{font-size:20px;font-stretch:105%}
+.card p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 0;padding:0;list-style:none}
+.tags li{font-size:13px;font-weight:500;padding:2px 10px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:auto;padding-top:8px}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.wip{font-size:13px;font-weight:600;color:var(--mute)}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band sec" id="work">
+<section class="band proj" id="projects">
 <div class="wrap">
-<h2>Product case studies</h2>
-<p class="lead">Each one starts with a problem I noticed as a user, then research, a prototype, and the metrics and risks I'd weigh before building it.</p>
-
-<article class="feat">
-<div>
-<p class="kind">Featured · December 2026</p>
+<div class="ph2">
+<h2>Projects</h2>
+<div class="filt" role="group" aria-label="Filter projects">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="product" aria-pressed="false">Product</button>
+<button type="button" data-f="data" aria-pressed="false">Data and AI</button>
+<button type="button" data-f="research" aria-pressed="false">Research</button>
+</div>
+</div>
+<ul class="grid" id="grid">
+<li class="card" data-c="product">
+<span class="side">Side A</span>
 <h3>Spotify Audio Twin Connect</h3>
-<p>Wrapped 2026 matched every listener with an anonymous Audio Twin in another country, then gave them no way to reach each other. I designed a safe way for twins to connect through music.</p>
-<ul class="tag"><li>User research</li><li>Figma prototype</li><li>Metrics</li><li>Trust and safety</li></ul>
-<div class="acts">
-<a class="btn p" href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener">Open the prototype</a>
-</div>
-</div>
-<dl class="facts">
-<div><dt>Problem</dt><dd>People wanted to connect with their twin and were turning to unofficial sites, uploading their Wrapped cards and contact details.</dd></div>
-<div><dt>Research</dt><dd>Launch-week signals (a 1.2M-view post, a 268-vote community idea) plus 6 user interviews: 5 wanted to connect, and one suggested translated messages.</dd></div>
-<div><dt>Solution</dt><dd>Mutual opt-in: nothing is shared until both twins say yes, nobody is ever shown a rejection, and the first hello is a song.</dd></div>
-<div><dt>Metric</dt><dd>Share of matches where a twin saves a song from the other, or plays their Blend, within 30 days. Listening, not social activity.</dd></div>
-<div><dt>Top risk</dt><dd>Privacy. Kept 18+ only, opt-in, and easy to switch off.</dd></div>
-</dl>
-</article>
+<p>Wrapped 2026 tells you someone across the world has your exact music taste, then gives you no way to reach them. I designed an opt-in way for twins to connect, starting with a song.</p>
+<ul class="tags"><li>User research</li><li>Figma</li><li>Metrics</li></ul>
+<div class="links"><a href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener">Prototype</a><a href="#audio-twin">Case study</a></div>
+</li>
+<li class="card" data-c="product">
+<span class="side">Side A</span>
+<h3>Song memories</h3>
+<p>I always end up playing one album on repeat during a trip. This idea links those albums to the places and brings them back a year later. Starting with user research.</p>
+<ul class="tags"><li>User research</li><li>Privacy</li></ul>
+<div class="links"><span class="wip">In progress</span></div>
+</li>
+<li class="card" data-c="product">
+<span class="side">Side A</span>
+<h3>TableTap</h3>
+<p>A restaurant ordering app we made for a class. I ran the surveys with 30 diners and restaurant staff to pick the idea, and we built the diner and restaurant screens in Figma.</p>
+<ul class="tags"><li>Market research</li><li>Figma</li><li>Team of 3</li></ul>
+<div class="links"><a href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z" target="_blank" rel="noopener">Deck and prototype</a></div>
+</li>
+<li class="card" data-c="data">
+<span class="side">Side B</span>
+<h3>PaperShield</h3>
+<p>Upload a contract and it flags the risky clauses. Built with RAG, GPT-4o and LangChain, then tested on five contract types: 85% answer accuracy and 95% abstention accuracy.</p>
+<ul class="tags"><li>RAG</li><li>LLM evaluation</li><li>Python</li></ul>
+<div class="links"><a href="https://github.com/preyashipoddar/papershield" target="_blank" rel="noopener">GitHub</a></div>
+</li>
+<li class="card" data-c="data">
+<span class="side">Side B</span>
+<h3>Flu staffing dashboard</h3>
+<p>Forecasts weekly flu hospitalizations across the US, then shows how many nurses to schedule. The forecast scored 37% better than CDC's baseline.</p>
+<ul class="tags"><li>Forecasting</li><li>Tableau</li><li>Python</li></ul>
+<div class="links"><a href="https://public.tableau.com/app/profile/preyashi.poddar5739" target="_blank" rel="noopener">Live dashboard</a></div>
+</li>
+<li class="card" data-c="research">
+<span class="side">Side B</span>
+<h3>Cultural alignment in LLMs</h3>
+<p>Fine-tuned models for five countries with LoRA and designed the evaluation comparing how culturally aligned they are. Co-authored the paper, published at EMNLP 2026.</p>
+<ul class="tags"><li>LoRA</li><li>Evaluation design</li><li>EMNLP 2026</li></ul>
+<div class="links"><span class="wip">HUMANS Lab, USC</span></div>
+</li>
+<li class="card" data-c="research">
+<span class="side">Side B</span>
+<h3>Sycophancy and norms in LLMs</h3>
+<p>Leading a project on when models just tell you what you want to hear, and when they fall back on stereotypes and social norms.</p>
+<ul class="tags"><li>LLM behaviour</li><li>Social science</li></ul>
+<div class="links"><span class="wip">In progress</span></div>
+</li>
+</ul>
 </div>
 </section>
 
 <style>
-.gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}
-.gh h3{font-size:20px}
-.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 0 12px;outline:none}
-.gal li{flex:0 0 clamp(190px,40vw,228px);scroll-snap-align:start}
-@media (min-width:1000px){.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);overflow:visible}}
-.gal img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:22px;border:1px solid var(--line);background:#121212}
-.gal b{display:block;margin-top:12px;font-size:15px}
-.gal span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:2px}
+.cs .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px}
+.cs h2{font-size:clamp(26px,3.6vw,36px)}
+.cs .side{display:block;margin-bottom:8px}
+.cs .lede{margin:14px 0 18px;font-size:17px}
+.facts{margin:0}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}
+.facts dt{font-weight:600}
+.facts dd{margin:2px 0 0;color:var(--mute)}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0 0 12px}
+.gal li{flex:0 0 clamp(170px,38vw,200px);scroll-snap-align:start}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:20px;border:1px solid var(--line);background:#121212}
+.gal span{display:block;font-size:14px;line-height:1.45;color:var(--mute);margin-top:10px}
+.gnote{font-family:Caveat,cursive;font-weight:700;font-size:20px;color:var(--blue);margin:0 0 10px}
+@media (max-width:900px){.cs .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" style="padding-top:0" aria-label="Audio Twin flow">
+<section class="band cs" id="audio-twin">
 <div class="wrap">
-<div class="gh"><h3>The flow, screen by screen</h3></div>
-<ol class="gal" id="gal" tabindex="0" aria-label="Prototype screens">
-<li><img src="img/connect.png" onerror="this.onerror=null;this.src='img/connect.webp'" alt="How you're connected screen with a Connect with your twin button" width="390" height="844" loading="lazy"><b>Tap Connect</b><span>Your twin isn't notified. You only connect if they tap too.</span></li>
-<li><img src="img/pending.png" onerror="this.onerror=null;this.src='img/pending.webp'" alt="Request sent screen with the twin greyed out and a pending clock" width="390" height="844" loading="lazy"><b>Request pending</b><span>A gentle wait. Many twins haven't opened Wrapped yet.</span></li>
-<li><img src="img/notify.png" onerror="this.onerror=null;this.src='img/notify.webp'" alt="Lock screen notification: Your Audio Twin said yes" width="390" height="844" loading="lazy"><b>Twin says yes</b><span>A notification tells you both chose to connect.</span></li>
-<li><img src="img/connected.png" onerror="this.onerror=null;this.src='img/connected.webp'" alt="You're connected screen with the two circles merged" width="390" height="844" loading="lazy"><b>You're connected</b><span>The circles merge and profiles are revealed.</span></li>
-<li><img src="img/sayhi.png" onerror="this.onerror=null;this.src='img/sayhi.webp'" alt="Chat screen with a suggested song and an editable hello note" width="390" height="844" loading="lazy"><b>Say hi with a song</b><span>A suggested song and note, translated automatically.</span></li>
-<li><img src="img/reply.png" onerror="this.closest('li').remove()" alt="Chat screen: Lucas replies, translated from Portuguese, and sends a song back" width="390" height="844" loading="lazy"><b>The reply, translated</b><span>Lucas answers in Portuguese and you read it in English, with the original underneath.</span></li>
+<div>
+<span class="side">Case study</span>
+<h2>Letting Audio Twins say hi</h2>
+<p class="lede">After Wrapped came out, people were posting their Audio Twin cards on Reddit and fan-made sites trying to find each other. Spotify had no way to connect, so I designed one.</p>
+<dl class="facts">
+<div><dt>What I found</dt><dd>A post about it got 1.2M views and a community idea got 268 votes. 5 of the 6 people I talked to wanted to connect, and one suggested translating messages.</dd></div>
+<div><dt>What I designed</dt><dd>Both twins have to tap Connect before anything is shared, nobody ever sees a rejection, and the first message is a song.</dd></div>
+<div><dt>How I'd measure it</dt><dd>Whether twins save each other's songs or play a Blend within 30 days, since Spotify cares about listening more than chatting.</dd></div>
+<div><dt>Biggest risk</dt><dd>Privacy. It stays 18+, opt-in and easy to turn off.</dd></div>
+</dl>
+<p style="margin:18px 0 0"><a href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener" style="font-weight:600">Click through the prototype</a></p>
+</div>
+<div>
+<p class="gnote">swipe through the screens →</p>
+<ol class="gal" tabindex="0" aria-label="Prototype screens">
+<li><img src="img/connect.png" onerror="this.onerror=null;this.src='img/connect.webp'" alt="How you're connected screen with a Connect with your twin button" width="390" height="844" loading="lazy"><span>Tap Connect. Your twin isn't told unless they tap it too.</span></li>
+<li><img src="img/pending.png" onerror="this.onerror=null;this.src='img/pending.webp'" alt="Request sent screen with the twin greyed out" width="390" height="844" loading="lazy"><span>Waiting. Lots of twins haven't opened Wrapped yet.</span></li>
+<li><img src="img/notify.png" onerror="this.onerror=null;this.src='img/notify.webp'" alt="Notification: Your Audio Twin said yes" width="390" height="844" loading="lazy"><span>They said yes.</span></li>
+<li><img src="img/connected.png" onerror="this.onerror=null;this.src='img/connected.webp'" alt="You're connected screen with two merged circles" width="390" height="844" loading="lazy"><span>The circles merge and you see who they are.</span></li>
+<li><img src="img/sayhi.png" onerror="this.onerror=null;this.src='img/sayhi.webp'" alt="Chat screen with a suggested song and note" width="390" height="844" loading="lazy"><span>The first message is a song.</span></li>
+<li><img src="img/reply.png" onerror="this.closest('li').remove()" alt="Lucas replies in Portuguese, shown translated into English" width="390" height="844" loading="lazy"><span>Lucas replies in Portuguese and you read it in English.</span></li>
 </ol>
 </div>
-</section>
-
-<style>
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column}
-.card h3{font-size:22px}
-.card .kind{color:var(--coral);font-weight:600;margin:0 0 8px}
-.card p{margin:12px 0 0}
-.card .acts{margin-top:auto;padding-top:20px}
-.soon{display:inline-block;font-size:13px;font-weight:700;padding:6px 14px;border-radius:14px;background:var(--lime);color:#141414}
-@media (max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" style="padding-top:0">
-<div class="wrap pair">
-<article class="card">
-<p class="kind">Course project · team of 3</p>
-<h3>TableTap: restaurant ordering app</h3>
-<p>I owned the market research: designed and ran questionnaires for both sides, surveying 30 potential diners and restaurant staff to choose the concept and size its growth potential against existing ordering apps.</p>
-<p>We built working Figma prototypes of the diner and restaurant screens and presented them to course staff and a product manager.</p>
-<ul class="tag"><li>Market research</li><li>Surveys</li><li>Figma prototype</li></ul>
-<div class="acts"><a class="btn s" href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z" target="_blank" rel="noopener">Open the deck</a></div>
-</article>
-<article class="card">
-<p class="kind">Next case study</p>
-<h3>Song memories that come back</h3>
-<p>Many people play an album on repeat during a trip or a chapter of life. This idea lets Spotify notice those moments, tie them to the place, and bring them back a year later.</p>
-<p>I'm starting with user research on how people connect songs to memories, and how much location they'd be comfortable sharing.</p>
-<ul class="tag"><li>User research</li><li>Data product</li><li>Privacy</li></ul>
-<div class="acts"><span class="soon">In progress</span></div>
-</article>
 </div>
 </section>
 
 <style>
-.more{background:var(--card);border-block:1px solid var(--line)}
-.rows{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px 32px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
-.rows b{font-size:17px}
-.rows span{color:var(--mute)}
-.rows a{font-weight:600;white-space:nowrap}
-@media (max-width:760px){.rows li{grid-template-columns:minmax(0,1fr)}}
+.exp{background:var(--paper);border-block:1px solid var(--line)}
+.exp .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px}
+.exp h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:16px}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs li{padding:14px 0;border-top:1px solid var(--line)}
+.jobs b{display:block}
+.jobs .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.jobs p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.off{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.off li{font-family:Caveat,cursive;font-weight:700;font-size:24px;padding:4px 16px;border:1.5px solid var(--ink);border-radius:24px}
+.off li:nth-child(odd){transform:rotate(-1.5deg)}.off li:nth-child(even){transform:rotate(1.5deg)}
+@media (max-width:820px){.exp .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band more" id="more">
+<section class="band exp" id="experience">
 <div class="wrap">
-<h2 style="font-size:clamp(24px,3vw,32px)">Data and AI projects</h2>
-<p class="lead">The technical side: models and dashboards that turn data into a decision.</p>
-<ul class="rows">
-<li><b>Flu staffing dashboard</b><span>Turned a weekly flu forecast into a nurse staffing decision on a live Tableau dashboard with a cost slider, cutting simulated staffing cost 23 to 35% against CDC's baseline.</span><a href="https://public.tableau.com/app/profile/preyashi.poddar5739" target="_blank" rel="noopener">Tableau</a></li>
-<li><b>PaperShield</b><span>A contract-risk tool built with RAG and GPT-4o, scored with a 5-metric LLM evaluation: 85% answer accuracy and 95% abstention accuracy.</span><a href="https://github.com/preyashipoddar/papershield" target="_blank" rel="noopener">GitHub</a></li>
-</ul>
-</div>
-</section>
-
-<style>
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px}
-.about p{margin:0 0 14px}
-.exp{list-style:none;margin:0;padding:0}
-.exp li{padding:14px 0;border-bottom:1px solid var(--line)}
-.exp b{display:block}
-.exp span{color:var(--mute);font-size:15px}
-@media (max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="about">
-<div class="wrap about">
 <div>
-<h2 style="font-size:clamp(28px,4vw,40px);margin-bottom:20px">About</h2>
-<p>I studied data science and psychology at USC, which is a good mix for product work: one half asks what the numbers say, the other asks why people behave the way they do.</p>
-<p>I've built dashboards product managers used at Amazon, designed LLM evaluations for AI research, and run focus groups and surveys. Now I'm focused on product: finding problems worth solving and shaping what gets built.</p>
-</div>
-<ul class="exp">
-<li><b>Research Assistant, HUMANS Lab, USC</b><span>Designed the LLM evaluation for a study accepted at EMNLP 2026</span></li>
-<li><b>Business Intelligence Engineer Intern, Amazon</b><span>Defined KPIs with product managers and built a dashboard for 15+ stakeholders</span></li>
-<li><b>Project Management Intern, Open University Skolkovo</b><span>Ran the market research that reshaped a program's India launch</span></li>
-<li><b>B.A. Data Science and Psychology, USC</b><span>GPA 3.86, Dean's List, Renaissance Scholar</span></li>
+<h2>Experience</h2>
+<ul class="jobs">
+<li><b>Research Assistant, HUMANS Lab, USC</b><span class="when">Jan 2026 – now</span><p>Fine-tuning and evaluating LLMs for cultural alignment. Co-authored an EMNLP 2026 paper.</p></li>
+<li><b>Business Intelligence Engineer Intern, Amazon</b><span class="when">May – Aug 2025</span><p>Defined KPIs with product managers and built a QuickSight dashboard used by 15+ stakeholders.</p></li>
+<li><b>Teaching Assistant, Intro to Python, USC</b><span class="when">Aug 2024 – May 2026</span><p>Taught 100 students. Two of my live-coded examples are now part of the course slides.</p></li>
+<li><b>Project Management Intern, Open University Skolkovo</b><span class="when">Jun – Aug 2023</span><p>Ran a focus group with Indian engineering students that changed what a tech education program launched in India.</p></li>
 </ul>
+</div>
+<div>
+<h2>Off the clock</h2>
+<ul class="off"><li>ultimate frisbee</li><li>watching sports</li><li>reading</li><li>cafe hopping</li><li>travelling</li></ul>
+<p style="margin:20px 0 0;color:var(--mute)">B.A. Data Science and Psychology, USC, 2026. Dean's List, Renaissance Scholar.</p>
+</div>
 </div>
 </section>
 
 <style>
-.foot{background:var(--deep);color:#f3f7f2}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
-.foot h2{font-size:clamp(26px,4vw,40px);max-width:16em}
-.foot p{margin:12px 0 0;color:#d6e2da}
-.foot .links{display:flex;flex-wrap:wrap;gap:12px}
-.foot .links a{border:1.5px solid #8fb3a2;color:#f3f7f2}
-.foot .links a.m{background:var(--lime);color:#141414;border-color:var(--lime)}
+.foot h2{font-size:clamp(26px,3.6vw,36px)}
+.foot p{margin:10px 0 0;color:var(--mute)}
+.cl{display:flex;flex-wrap:wrap;gap:10px}
+.cl a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;border:1.5px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}
+.cl a.m{background:var(--red);border-color:var(--red);color:#fff}
+.cl a:hover{opacity:.85}
 </style>
 <footer class="band foot" id="contact">
 <div class="wrap">
 <div>
-<h2>Let's talk about product.</h2>
+<h2>Say hi</h2>
 <p>preyashipoddar@gmail.com</p>
 </div>
-<div class="links">
-<a class="btn m" href="mailto:preyashipoddar@gmail.com">Email me</a>
-<a class="btn" href="https://www.linkedin.com/in/preyashipoddar" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://github.com/preyashipoddar" target="_blank" rel="noopener">GitHub</a>
+<div class="cl">
+<a class="m" href="mailto:preyashipoddar@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/preyashipoddar" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/preyashipoddar" target="_blank" rel="noopener">GitHub</a>
 </div>
 </div>
 </footer>
+
+<script>
+{
+const btns=document.querySelectorAll('.filt button');
+const cards=document.querySelectorAll('#grid .card');
+btns.forEach(b=>b.addEventListener('click',()=>{
+const f=b.dataset.f;
+btns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+cards.forEach(c=>{c.hidden=!(f==='all'||c.dataset.c===f)});
+}));
+}
+</script>
 </body>
 </html>
