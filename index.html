@@ -39,7 +39,7 @@ a{color:var(--blue)}
 <nav class="nav" aria-label="Main">
 <div class="wrap">
 <b>preyashi</b>
-<ul><li><a href="#projects">Projects</a></li><li><a href="#audio-twin">Case study</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#flashbacks">Case studies</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
 </div>
 </nav>
 
@@ -122,12 +122,12 @@ a{color:var(--blue)}
 <div class="ph2"><h2>Tracklist</h2><span class="hand">what I've been working on</span></div>
 <ul class="tl">
 <li class="tb big"><p class="kind">Research · EMNLP 2026</p><h3>PALMS: cultural alignment in LLMs</h3><p class="why">if AI talks to everyone, does it understand everyone?</p><p class="d">At the HUMANS Lab at USC, I fine-tuned models for five countries with LoRA and designed the evaluation comparing how culturally aligned they are. I co-authored the paper.</p><ul class="tags"><li>LoRA</li><li>Evaluation design</li><li>Fine-tuning</li></ul><div class="links"><a href="https://arxiv.org/pdf/2608.01458" target="_blank" rel="noopener">Read the paper</a></div></li>
+<li class="tb big"><p class="kind">Product case study · data</p><h3>Spotify Flashbacks</h3><p class="why">a year later, the songs you had on repeat come back</p><p class="d">Like Google Photos memories for music. I interviewed 5 people, designed and tested the flow with 5 more, and built the era detection in Python on real listening data to check that the idea could actually work.</p><ul class="tags"><li>User research</li><li>Prototyping</li><li>Python</li><li>Unsupervised learning</li></ul><div class="links"><a href="https://claude.ai/artifact/W71DPAQXV8y3q7bcQLiPJk#play-Notification" target="_blank" rel="noopener">Prototype</a><a href="#flashbacks">Case study</a><a href="https://claude.ai/artifact/L8nvNbAhJoVLDZpiLxCpw1" target="_blank" rel="noopener">One-pager</a><a href="https://github.com/preyashipoddar/spotify-flashbacks" target="_blank" rel="noopener">Notebook on GitHub</a></div></li>
 <li class="tb"><p class="kind">Research · leading</p><h3>Sycophancy and norms in LLMs</h3><p class="why">when AI just tells you what you want to hear</p><p class="d">I'm leading a project on when models agree with you no matter what, and when they fall back on stereotypes and social norms.</p><ul class="tags"><li>LLM behaviour</li><li>Social science</li></ul><div class="links"><span class="wip">In progress</span></div></li>
 <li class="tb"><p class="kind">Product case study</p><h3>Spotify Audio Twin Connect</h3><p class="why">designing for real people, trade-offs and all</p><p class="d">Wrapped 2026 tells you someone across the world has your exact music taste, then gives you no way to reach them. I designed an opt-in way for twins to connect, starting with a song.</p><ul class="tags"><li>User research</li><li>Figma</li><li>Metrics</li></ul><div class="links"><a href="https://www.figma.com/proto/Crk8OffGCFKrYwXXkPSqGR/Spotify--Audio-Twin?node-id=0-1&amp;t=2dBzvpB3IQePPUsr-1" target="_blank" rel="noopener">Prototype</a><a href="#audio-twin">Case study</a></div></li>
 <li class="tb"><p class="kind">AI tool</p><h3>PaperShield</h3><p class="why">building an AI tool, and checking when it's wrong</p><p class="d">Upload a contract and it flags the risky clauses. Built with RAG, GPT-4o and LangChain, then tested on five contract types: 85% answer accuracy and 95% abstention accuracy.</p><ul class="tags"><li>RAG</li><li>LLM evaluation</li><li>Python</li></ul><div class="links"><a href="https://github.com/preyashipoddar/papershield" target="_blank" rel="noopener">GitHub</a></div></li>
 <li class="tb"><p class="kind">Data dashboard</p><h3>Flu staffing dashboard</h3><p class="why">a forecast should tell someone what to do</p><p class="d">Forecasts weekly flu hospitalizations across the US, then shows how many nurses to schedule. The forecast scored 37% better than CDC's baseline.</p><ul class="tags"><li>Forecasting</li><li>Python</li><li>Tableau</li></ul><div class="links"><a href="https://public.tableau.com/app/profile/preyashi.poddar5739" target="_blank" rel="noopener">Live dashboard</a></div></li>
 <li class="tb"><p class="kind">Product · team of 3</p><h3>TableTap</h3><p class="why">asking diners and restaurants what they actually need</p><p class="d">A restaurant ordering app. I ran the surveys with 30 diners and restaurant staff to pick the idea, and we built the diner and restaurant screens in Figma.</p><ul class="tags"><li>Surveys</li><li>Figma</li></ul><div class="links"><a href="https://www.figma.com/deck/mvLkhQ8B32SUJ6ced79M6Z" target="_blank" rel="noopener">Deck and prototype</a></div></li>
-<li class="tb"><p class="kind">In progress</p><h3>Song memories</h3><p class="why">the albums I play on repeat on trips</p><p class="d">An idea for linking the albums you played on repeat to the places you were, and bringing them back a year later. I'm starting with user research.</p><ul class="tags"><li>User research</li><li>Privacy</li></ul></li>
 </ul>
 </div>
 </section>
@@ -148,6 +148,36 @@ a{color:var(--blue)}
 .gnote{font-family:Caveat,cursive;font-weight:700;font-size:20px;color:var(--blue);margin:0 0 10px}
 @media (max-width:900px){.cs .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section class="band cs" id="flashbacks">
+<div class="wrap">
+<div>
+<span class="side">Case study</span>
+<h2>Bringing back the songs you had on repeat</h2>
+<p class="lede">Everyone I interviewed had songs tied to a time in their life, but nobody saved them, and they only found them again by accident on shuffle. Flashbacks brings them back on the anniversary.</p>
+<dl class="facts">
+<div><dt>What I found</dt><dd>All 5 people I interviewed tied songs to eras or people, not places. 4 of 5 liked a "year ago" flashback, and 2 had songs they'd never want back.</dd></div>
+<div><dt>What I designed</dt><dd>An anniversary notification and Home tile that open a short playlist. Hiding a song or a whole era is one tap, and a place is only named when you were away from home.</dd></div>
+<div><dt>Can the data do it?</dt><dd>I built era detection in Python and tested it on my own Spotify history and 40 Last.fm users. A personal threshold cut my eras from 10 to 4, all real, and a trip detector found a 6-day trip to Kenya. I also tried topic modelling.</dd></div>
+<div><dt>Testing</dt><dd>5 people in 3 rounds. Round 1 found four menu problems, all from controls behaving differently than in the rest of Spotify. All fixed.</dd></div>
+<div><dt>How I'd measure it</dt><dd>Whether people play a flashback's songs again within 30 days, outside the flashback.</dd></div>
+</dl>
+<p style="margin:18px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px"><a href="https://claude.ai/artifact/W71DPAQXV8y3q7bcQLiPJk#play-Notification" target="_blank" rel="noopener" style="font-weight:600">Click through the prototype</a><a href="https://claude.ai/artifact/L8nvNbAhJoVLDZpiLxCpw1" target="_blank" rel="noopener" style="font-weight:600">Read the one-pager</a><a href="https://github.com/preyashipoddar/spotify-flashbacks" target="_blank" rel="noopener" style="font-weight:600">See the notebook</a></p>
+</div>
+<div>
+<p class="gnote">swipe through the screens →</p>
+<ol class="gal" tabindex="0" aria-label="Flashbacks prototype screens">
+<li><img src="img/fb-notify.png" alt="Lock screen notification: A year ago, on repeat. Your Portugal week is back." width="390" height="844" loading="lazy"><span>On the anniversary, a notification names the era, never the songs.</span></li>
+<li><img src="img/fb-home.png" alt="Spotify Home with a tile: A year ago, on repeat, Your Portugal week" width="390" height="844" loading="lazy"><span>A tile on Home, labelled "Based on your region".</span></li>
+<li><img src="img/fb-playlist.png" alt="Flashback playlist: Your Portugal week, with five songs and play counts" width="390" height="844" loading="lazy"><span>A short playlist of the songs you had on repeat.</span></li>
+<li><img src="img/fb-hide.png" alt="Song menu with Hide this song and Hide this whole era" width="390" height="844" loading="lazy"><span>Hide a song, or the whole era.</span></li>
+<li><img src="img/fb-hidden.png" alt="Playlist with a message: Rein Me In hidden from this Flashback, Undo" width="390" height="844" loading="lazy"><span>Gone, with Undo.</span></li>
+<li><img src="img/fb-share.png" alt="Share card for one song: On repeat during my Portugal week" width="390" height="844" loading="lazy"><span>Share one song, or the whole Flashback.</span></li>
+<li><img src="img/fb-settings.png" alt="Settings: Show Flashbacks, Notify me, Name eras after places, Hidden eras and songs" width="390" height="844" loading="lazy"><span>Everything can be turned off in Settings.</span></li>
+</ol>
+</div>
+</div>
+</section>
+
 <section class="band cs" id="audio-twin">
 <div class="wrap">
 <div>
